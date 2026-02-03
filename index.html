@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MyRetroTVs India</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+    <header class="hero">
+      <div class="hero__top">
+        <div>
+          <div class="hero__badge">Retro TV Simulator</div>
+          <h1>MyRetroTVs: India Edition</h1>
+        </div>
+        <div class="hero__filters">
+          <div class="filters__title">Categories</div>
+          <div class="filters__list" id="headerFilters"></div>
+        </div>
+      </div>
+      <p>
+        Flip through Indian ads, movie channels, songs, and news just like classic
+        TV days. Use the controls on the set to power on, switch channels, and
+        open the guide.
+      </p>
+    </header>
+
+    <main class="layout">
+      <section class="tv">
+        <div class="tv__frame">
+          <div class="crt__display">
+            <div class="tv__screen" id="screen">
+            <div class="screen__video" id="screenVideo">
+              <div id="screenPlayer"></div>
+            </div>
+            <div class="screen__content" id="screenContent">
+              <div class="screen__logo" id="screenLogo">MY RETRO TV</div>
+              <div class="screen__title" id="screenTitle">Power Off</div>
+              <div class="screen__meta" id="screenMeta">
+                Press Power to begin
+              </div>
+            </div>
+            <div class="screen__static" id="static"></div>
+            <div class="screen__scanlines"></div>
+            <div class="screen__phosphor"></div>
+            <div class="screen__glow"></div>
+            </div>
+          </div>
+
+          <div class="crt__logo">SONY</div>
+
+          <div class="crt__lower">
+            <div class="crt__speaker" aria-hidden="true"></div>
+            <div class="tv__controls tv__controls--deck">
+              <div class="control__row">
+                <button class="btn" id="powerBtn">Power</button>
+                <button class="btn" id="menuBtn">Menu</button>
+              </div>
+              <div class="control__row">
+                <button class="btn" id="chUp">CH ▲</button>
+                <button class="btn" id="chDown">CH ▼</button>
+              </div>
+              <div class="control__row">
+                <button class="btn" id="volUp">VOL +</button>
+                <button class="btn" id="volDown">VOL -</button>
+              </div>
+              <div class="control__meter">
+                <span>Volume</span>
+                <div class="meter" id="volumeMeter">
+                  <div class="meter__fill" id="volumeFill"></div>
+                </div>
+              </div>
+              <div class="control__status" id="channelStatus">
+                Channel 01 · Ads
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="sidepanel">
+        <div class="panel__card">
+          <h2>Quick Actions</h2>
+          <div class="panel__actions">
+            <button class="ghost" id="randomBtn">Random Channel</button>
+            <button class="ghost" id="muteBtn">Mute</button>
+            <button class="ghost" id="toggleGuide">Open Guide</button>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <section class="guide" id="guide">
+      <div class="guide__panel">
+        <div class="guide__header">
+          <h2>Indian TV Guide</h2>
+          <button class="ghost" id="closeGuide">Close</button>
+        </div>
+        <p>
+          Pick the categories you want in rotation. Channel up/down will only
+          cycle through selected categories.
+        </p>
+        <div class="guide__filters" id="filters"></div>
+        <div class="guide__controls">
+          <button class="ghost" id="selectAll">Select All</button>
+          <button class="ghost" id="selectNone">Select None</button>
+        </div>
+        <div class="guide__grid" id="channelGrid"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Made for retro vibes · India Edition</span>
+    </footer>
+
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
